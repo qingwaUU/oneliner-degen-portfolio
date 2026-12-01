@@ -1,3 +1,4 @@
+// One-line roast: a portfolio of leverage plus one screenshot of a green day.
 import { mkdirSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 
